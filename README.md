@@ -3,6 +3,8 @@
 把 [Obscura](https://github.com/h4ckf0r0day/obscura) 无头浏览器接为 DeepSeek Harness 的 MCP 工具，
 供所有会话的 agent 直接调用（`mcp__obscura__browser_*`）。零运行时依赖（仅 Node 内置模块）。
 
+在 dsh-go 手机 App 内置的 DSH 引擎中同样可用；不依赖 dsh-go 原生插件接口。
+
 ## 特性
 
 - 通用浏览器自动化：导航 / 快照 / 截图 / PDF / 点击 / 填表 / 执行 JS 等 30 多个工具。
