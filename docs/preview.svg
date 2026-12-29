@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="sans-serif">
+  <rect width="800" height="300" fill="#fafafa"/>
+  <rect x="40" y="90" width="180" height="120" rx="12" fill="#1a1a1a"/>
+  <text x="130" y="140" fill="#fff" font-size="20" text-anchor="middle">Agent</text>
+  <text x="130" y="170" fill="#bbb" font-size="14" text-anchor="middle">任意会话 / 子代理</text>
+  <rect x="310" y="90" width="180" height="120" rx="12" fill="#8b5cf6"/>
+  <text x="400" y="140" fill="#fff" font-size="20" text-anchor="middle">MCP stdio</text>
+  <text x="400" y="170" fill="#ede9fe" font-size="14" text-anchor="middle">dsh-mcp-client</text>
+  <rect x="580" y="90" width="180" height="120" rx="12" fill="#1a1a1a"/>
+  <text x="670" y="140" fill="#fff" font-size="20" text-anchor="middle">Obscura</text>
+  <text x="670" y="170" fill="#bbb" font-size="14" text-anchor="middle">Rust + V8 无头引擎</text>
+  <path d="M220 130 H310" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <path d="M310 170 H220" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <path d="M490 130 H580" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <path d="M580 170 H490" stroke="#555" stroke-width="3" marker-end="url(#a)"/>
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#555"/>
+    </marker>
+  </defs>
+  <text x="265" y="118" fill="#666" font-size="13" text-anchor="middle">工具调用</text>
+  <text x="265" y="196" fill="#666" font-size="13" text-anchor="middle">结果</text>
+  <text x="535" y="118" fill="#666" font-size="13" text-anchor="middle">navigate / click</text>
+  <text x="535" y="196" fill="#666" font-size="13" text-anchor="middle">文本 / PNG / PDF</text>
+  <text x="400" y="262" fill="#888" font-size="14" text-anchor="middle">CJK 字体自动探测 · 时区跟随主机 · 每会话独立进程</text>
+</svg>

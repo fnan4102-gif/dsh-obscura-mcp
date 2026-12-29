@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Obscura 浏览器",
+    "description": "把本机 Obscura 无头浏览器接为 MCP 工具：网页抓取、JS 执行、截图、PDF，供所有会话的 agent 使用。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Obscura Browser",
+    "description": "Connects the local Obscura headless browser as MCP tools: page fetch, JS evaluation, screenshots and PDF for agents in every session.",
+    "detail": "docs/DETAIL.md"
+  }
+}
