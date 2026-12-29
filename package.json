@@ -1,6 +1,6 @@
 {
   "name": "dsh-obscura-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Obscura headless browser as DSH MCP tools, with DSH adaptation fixes: PDF saved to file, long-timeout links/evaluate, press_key default actions, host-following timezone.",
   "type": "module",
   "exports": {

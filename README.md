@@ -1,5 +1,9 @@
 # dsh-obscura-mcp
 
+> **个人自用 · vibe coding 实验性插件，不保证维护。**
+>
+> 非官方社区插件，与 Obscura 作者及 DeepSeek、DSH Go 官方无关，未获其背书。
+
 把 [Obscura](https://github.com/h4ckf0r0day/obscura) 无头浏览器接为 DeepSeek Harness 的 MCP 工具，
 供所有会话的 agent 直接调用（`mcp__obscura__browser_*`）。零运行时依赖（仅 Node 内置模块）。
 

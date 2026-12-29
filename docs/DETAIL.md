@@ -1,9 +1,14 @@
 # Obscura 浏览器 MCP 连接
 
+> **个人自用 · vibe coding 实验性插件，不保证维护。**
+>
+> 非官方社区插件，与 Obscura 作者及 DeepSeek、DSH Go 官方无关，未获其背书。
+
 ![agent 通过 MCP 驱动本机 Obscura 引擎](preview.svg)
 
 把本机安装的 **Obscura**（Rust 无头浏览器，官方 `h4ckf0r0day/obscura`）接为 MCP 工具。
 安装后本 profile 的**所有会话 / 子代理**都能直接调用 `mcp__obscura__browser_*` 工具，无需各自启动进程。
+在 dsh-go 手机 App 内置的 DSH 引擎中同样可用；不依赖 dsh-go 原生插件接口。
 
 ## 前置要求
 
